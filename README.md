@@ -1,1 +1,0 @@
-# bkash-auto-verify
