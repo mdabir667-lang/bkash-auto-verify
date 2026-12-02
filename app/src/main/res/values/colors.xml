@@ -1,0 +1,11 @@
+<resources>
+    <color name="ink">#172033</color>
+    <color name="muted">#687386</color>
+    <color name="pink">#E2136E</color>
+    <color name="pink_dark">#B90D58</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="screen">#F4F6FA</color>
+    <color name="green">#138A5B</color>
+    <color name="green_soft">#E6F6EF</color>
+    <color name="line">#E8ECF2</color>
+</resources>
